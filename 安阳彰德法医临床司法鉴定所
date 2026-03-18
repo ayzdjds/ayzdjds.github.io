@@ -1,0 +1,852 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>安阳彰德法医临床司法鉴定所</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    
+    <script>
+        tailwind.config = {
+            主题: {
+                扩展: {
+                    颜色：{
+                        主要：'#165DFF'
+                        次要颜色: ''#36B37E',
+                        暗色：'#1E293B'
+                        光：'#F8FAFC'
+                    },
+                    字体族: {
+                        字体: ['Inter', 'system-ui', 'sans-serif']
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .nav-link {
+                @apply px-4 py-2 text-gray-700 hover:text-primary transition-colors duration-300;
+            }
+            .nav-link-active {
+                @apply px-4 py-2 text-primary font-medium border-b-2 border-primary;
+            }
+            .section-title {
+                @apply text-2xl md:text-3xl font-bold text-center mb-8 relative after:content-[''] after:absolute after:w-20 after:h-1 after:bg-primary after:left-1/2 after:-translate-x-1/2 after:bottom-[-10px];
+            }
+            .card-hover {
+                @apply hover:shadow-lg transition-shadow duration-300 hover:-translate-y-1;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 顶部导航栏 - 固定+响应式 -->
+    <header class="sticky top-0 bg-white shadow-md z-50">
+        <div class="container mx-auto px-4">
+            <!-- 头部信息 -->
+            <div class="flex justify-between items-center py-3 border-b border-gray-200">
+                <div class="flex items-center">
+                    <i class="fa fa-balance-scale text-primary text-2xl mr-3"></i>
+                    <div>
+                        安阳彰德法医临床司法鉴定所
+                        专业 · 公正 · 科学 · 严谨
+                    </div>
+                </div>
+                
+                    
+                        
+                        <span>咨询热线：0372-3683356</span>
+                    </div>
+                    
+                        
+                        地址：安阳市北关区光辉路10号
+                    </div>
+                </div>
+            </div>
+            
+            
+            <nav class="flex justify-between items-center py-3">
+                <ul class="flex flex-wrap">
+                    <li><a href="#home" class="nav-link-active">首页</a></li>
+                    <li><a href="#about" class="nav-link">机构简介</a></li>
+                    <li><a href="#services" class="nav-link">机构业务</a></li>
+                    <li><a href="#experts" class="nav-link">专家简介</a></li>
+                    <li><a href="#contact" class="nav-link">在线咨询</a></li>
+                </ul>
+                
+                <!-- 移动端菜单按钮 -->
+                <button id="menuBtn" class="md:hidden text-gray-700 focus:outline-none">
+                    <i class="fa fa-bars text-xl"></i>
+                </button>
+            </nav>
+            
+            <!-- 移动端下拉菜单 -->
+            <div id="mobileMenu" class="md:hidden hidden bg-white border-t border-gray-200 py-2">
+                <ul class="space-y-2">
+                    <li><a href="#home" class="block px-4 py-2 text-primary">首页</a></li>
+                    <li><a href="#about" class="block px-4 py-2 text-gray-700 hover:text-primary">机构简介</a></li>
+                    <li><a href="#services" class="block px-4 py-2 text-gray-700 hover:text-primary">机构业务</a></li>
+                    <li><a href="#experts" class="block px-4 py-2 text-gray-700 hover:text-primary">专家简介</a></li>
+                    <li><a href="#contact" class="block px-4 py-2 text-gray-700 hover:text-primary">在线咨询</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- 首页横幅 -->
+    <section id="home" class="bg-primary/90 text-white py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">权威司法鉴定 · 维护公平正义</h2>
+                <p class="text-lg md:text-xl mb-8 opacity-90">安阳彰德法医临床司法鉴定所，为您提供专业、公正、科学的法医临床司法鉴定服务</p>
+                <a href="#contact" class="inline-block bg-white text-primary font-medium px-8 py-3 rounded-lg hover:bg-gray-100 transition-colors duration-300">
+                    在线咨询 <i class="fa fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 机构简介 -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title">机构简介</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                       <!-- 机构简介 - 图片轮播 -->
+<div>
+    <!-- 轮播容器 -->
+    <div class="relative rounded-lg shadow-md overflow-hidden">
+        <!-- 轮播图片列表 -->
+        <div id="carouselImages" class="flex transition-transform duration-500 ease-in-out">
+            <img src="office1.jpg" alt="司法鉴定所办公环境1" class="w-full h-auto flex-shrink-0">
+            <img src="office2.jpg" alt="司法鉴定所办公环境2" class="w-full h-auto flex-shrink-0">
+            <img src="office3.jpg" alt="司法鉴定所办公环境3" class="w-full h-auto flex-shrink-0">
+        <img src="office4.jpg" alt="司法鉴定所办公环境4" class="w-full h-auto flex-shrink-0">
+</div>
+        
+        <!-- 左右切换按钮 -->
+        <button id="prevBtn" class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/30 text-white rounded-full flex items-center justify-center hover:bg-black/50 transition-colors">
+            <i class="fa fa-chevron-left"></i>
+        </button>
+        <button id="nextBtn" class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/30 text-white rounded-full flex items-center justify-center hover:bg-black/50 transition-colors">
+            <i class="fa fa-chevron-right"></i>
+        </button>
+        
+        <!-- 底部圆点指示器 -->
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
+            <button class="w-3 h-3 rounded-full bg-white/70 hover:bg-white transition-colors carousel-dot active" data-index="0"></button>
+            <button class="w-3 h-3 rounded-full bg-white/70 hover:bg-white transition-colors carousel-dot" data-index="1"></button>
+            <button class="w-3 h-3 rounded-full bg-white/70 hover:bg-white transition-colors carousel-dot" data-index="2"></button>
+<button class="w-3 h-3 rounded-full bg-white/70 hover:bg-white transition-colors carousel-dot" data-index="3"></button>
+        </div>
+    </div>
+    <!-- 轮播功能JS -->
+    <script>
+        // 轮播核心变量
+        const carouselImages = document.getElementById('carouselImages');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const dots = document.querySelectorAll('.carousel-dot');
+        let currentIndex = 0;
+        const totalImages = dots.length;
+        
+        // 切换图片函数
+        function goToSlide(index) {
+            // 处理边界
+            if (index < 0) index = totalImages - 1;
+            if (index >= totalImages) index = 0;
+            
+            // 移动图片容器
+            carouselImages.style.transform = `translateX(-${index * 100}%)`;
+            
+            // 更新圆点样式
+            dots.forEach((dot, i) => {
+                if (i === index) {
+                    dot.classList.add('bg-white');
+                    dot.classList.remove('bg-white/70');
+                } else {
+                    dot.classList.remove('bg-white');
+                    dot.classList.add('bg-white/70');
+                }
+            });
+            
+            currentIndex = index;
+        }
+        
+        // 绑定按钮事件
+        prevBtn.addEventListener('click', () => goToSlide(currentIndex - 1));
+        nextBtn.addEventListener('click', () => goToSlide(currentIndex + 1));
+        
+        // 绑定圆点事件
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => goToSlide(index));
+        });
+        
+        // 自动轮播（3秒切换一次）
+        let autoPlay = setInterval(() => goToSlide(currentIndex + 1), 3000);
+        
+        // 鼠标悬停暂停轮播
+        carouselImages.parentElement.addEventListener('mouseenter', () => {
+            clearInterval(autoPlay);
+        });
+        
+        // 鼠标离开恢复轮播
+        carouselImages.parentElement.addEventListener('mouseleave', () => {
+            autoPlay = setInterval(() => goToSlide(currentIndex + 1), 3000);
+        });
+    </script>
+</div>
+                    </div>
+                    <div class="text-gray-700 space-y-4">
+                        <p>安阳彰德法医临床司法鉴定所是经河南省司法厅批准设立的专业法医临床司法鉴定机构，具有独立法人资格，面向社会提供专业的法医临床司法鉴定服务。</p>
+                        <p>本所拥有一支高素质的司法鉴定人队伍，配备先进的鉴定设备和完善的质量管理体系，严格遵循科学、客观、独立、公正的原则，为司法机关、仲裁机构、企事业单位及个人提供专业、准确的司法鉴定意见。</p>
+                        <p>自成立以来，本所始终坚持以质量求生存，以信誉求发展，严格遵守国家法律法规和行业规范，确保鉴定结论的科学性和权威性，赢得了社会各界的广泛认可和信赖。</p>
+                        <div class="flex flex-wrap gap-4 pt-2">
+                            <div class="flex items-center">
+                                <i class="fa fa-check-circle text-secondary text-xl mr-2"></i>
+                                <span>司法厅正规备案</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fa fa-check-circle text-secondary text-xl mr-2"></i>
+                                <span>专业鉴定团队</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fa fa-check-circle text-secondary text-xl mr-2"></i>
+                                <span>先进鉴定设备</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fa fa-check-circle text-secondary text-xl mr-2"></i>
+                                <span>公正权威结论</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 机构资质 -->
+                <div class="mt-12">
+                    <h3 class="text-xl font-semibold mb-6 text-center">机构资质</h3>
+                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- 司法鉴定许可证图片 -->
+        <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+            <h4 class="font-medium mb-3 text-lg">司法鉴定许可证</h4>
+            <!-- 核心：插入许可证图片 -->
+            <img src="许可证.jpg" alt="安阳彰德法医临床司法鉴定所许可证" 
+                 class="w-full max-w-md mx-auto rounded border border-gray-200 hover:scale-105 transition-transform duration-300"
+                 style="max-height: 400px; object-fit: contain;">
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg text-center card-hover">
+                            <h4 class="font-medium">质量管理认证</h4>
+          <!-- 核心：插入资质认证图片 -->
+            <img src="协会.jpg" alt="安阳彰德法医临床司法鉴定所资质认证" 
+                 class="w-full max-w-md mx-auto rounded border border-gray-200 hover:scale-105 transition-transform duration-300"
+                 style="max-height: 400px; object-fit: contain;">
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg text-center card-hover">                            
+                            <h4 class="font-medium">行业先进单位</h4>
+<!-- 核心：插入先进单位图片 -->
+            <img src="优秀.jpg" alt="安阳彰德法医临床司法鉴定所先进单位" 
+                 class="w-full max-w-md mx-auto rounded border border-gray-200 hover:scale-105 transition-transform duration-300"
+                 style="max-height: 400px; object-fit: contain;">
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg text-center card-hover">                           
+                            <h4 class="font-medium">诚信示范机构</h4>
+<!-- 核心：插入诚信等级图片 -->
+            <img src="诚信.jpg" alt="安阳彰德法医临床司法鉴定所诚信等级证" 
+                 class="w-full max-w-md mx-auto rounded border border-gray-200 hover:scale-105 transition-transform duration-300"
+                 style="max-height: 400px; object-fit: contain;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 机构业务 -->
+    <section id="services" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title">机构业务</h2>
+            
+            <div class="max-w-5xl mx-auto">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- 业务类型1 -->
+                    <div class="bg-white rounded-lg shadow-sm p-6 card-hover">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fa fa-stethoscope text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-3">人身损伤程度鉴定</h3>
+                        <p class="text-gray-600 text-sm">包括人体损伤程度鉴定（重伤、轻伤、轻微伤），适用于刑事案件、治安案件中的损伤程度评定。</p>
+                    </div>
+                    
+                    <!-- 业务类型2 -->
+                    <div class="bg-white rounded-lg shadow-sm p-6 card-hover">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fa fa-medkit text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-3">伤残等级鉴定</h3>
+                        <p class="text-gray-600 text-sm">道路交通事故、工伤事故、人身损害等导致的伤残等级评定，为赔偿提供科学依据。</p>
+                    </div>
+                    
+                    <!-- 业务类型3 -->
+                    <div class="bg-white rounded-lg shadow-sm p-6 card-hover">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fa fa-clock-o text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-3">误工、护理、营养期鉴定</h3>
+                        <p class="text-gray-600 text-sm">评定因损伤导致的误工期限、护理期限和营养期限，为相关费用计算提供专业意见。</p>
+                    </div>
+                    
+                    <!-- 业务类型4 -->
+                    <div class="bg-white rounded-lg shadow-sm p-6 card-hover">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fa fa-heartbeat text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-3">伤病关系鉴定</h3>
+                        <p class="text-gray-600 text-sm">分析损伤与疾病之间的因果关系，确定损伤参与度，为责任划分提供科学依据。</p>
+                    </div>
+                    
+                    <!-- 业务类型5 -->
+                    <div class="bg-white rounded-lg shadow-sm p-6 card-hover">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fa fa-hospital-o text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-3">后续治疗费用鉴定</h3>
+                        <p class="text-gray-600 text-sm">评估因损伤需要进行后续治疗的项目和费用，为赔偿金额确定提供专业参考。</p>
+                    </div>
+                    
+                    <!-- 业务类型6 -->
+                    <div class="bg-white rounded-lg shadow-sm p-6 card-hover">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fa fa-user-md text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-3">医疗损害鉴定</h3>
+                        <p class="text-gray-600 text-sm">评估医疗行为是否存在过错，以及过错与损害后果之间的因果关系和参与度。</p>
+                    </div>
+                </div>
+                
+                <!-- 鉴定流程 -->
+                <div class="mt-16 bg-white rounded-lg shadow-sm p-8">
+                    <h3 class="text-xl font-semibold mb-6 text-center">司法鉴定流程</h3>
+                    <div class="relative">
+                        <!-- 流程线 -->
+                        <div class="absolute left-8 top-8 bottom-8 w-0.5 bg-primary/20 hidden md:block"></div>
+                        
+                        <!-- 流程步骤 -->
+                        <div class="space-y-8 relative">
+                            <div class="flex md:flex-row flex-col items-start gap-4">
+                                <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white font-bold text-lg shrink-0">1</div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-2">委托受理</h4>
+                                    <p class="text-gray-600">委托人提交鉴定委托书及相关材料，本所审核后决定是否受理，签订鉴定协议书。</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex md:flex-row flex-col items-start gap-4">
+                                <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white font-bold text-lg shrink-0">2</div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-2">材料审查</h4>
+                                    <p class="text-gray-600">鉴定人审查送检材料，了解案情，必要时要求补充相关材料或进行调查取证。</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex md:flex-row flex-col items-start gap-4">
+                                <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white font-bold text-lg shrink-0">3</div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-2">法医检查</h4>
+                                    <p class="text-gray-600">对被鉴定人进行法医临床检查，必要时借助医学仪器设备进行辅助检查。</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex md:flex-row flex-col items-start gap-4">
+                                <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white font-bold text-lg shrink-0">4</div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-2">分析论证</h4>
+                                    <p class="text-gray-600">根据检查结果和相关标准，进行科学分析和论证，形成初步鉴定意见。</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex md:flex-row flex-col items-start gap-4">
+                                <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white font-bold text-lg shrink-0">5</div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-2">出具报告</h4>
+                                    <p class="text-gray-600">制作正式司法鉴定意见书，加盖公章和鉴定人签章，送达委托人。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 专家简介 -->
+    <section id="experts" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title">专家简介</h2>
+            
+            <div class="max-w-5xl mx-auto">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- 专家1 -->
+                    <div class="bg-gray-50 rounded-lg overflow-hidden card-hover">
+                        <img src="李保安.jpg" alt="李保安 教授" class="w-full h-68 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold mb-1">李保安</h3>
+ 
+                            <p class="text-primary font-medium mb-3">教授级法医师 / 机构负责人</p>
+                            <p class="text-gray-600 text-sm mb-4">从事法医临床司法鉴定工作30余年，发表专业论文20余篇，擅长医疗损害鉴定、伤病关系分析，具有丰富的实践经验和深厚的专业理论功底，擅长复杂人身损伤程度和伤残等级鉴定。</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">医学硕士</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">教授级法医师</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">司法鉴定专家</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 专家2 -->
+                    <div class="bg-gray-50 rounded-lg overflow-hidden card-hover">
+                        <img src="王香菊.jpg" alt="王香菊 教授" class="w-full h-68 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold mb-1">王香菊</h3>
+                            <p class="text-primary font-medium mb-3">教授级法医师</p>
+                            <p class="text-gray-600 text-sm mb-4">临床医学专业背景，从事法医鉴定工作20余年，擅长医疗损害鉴定、伤病关系分析，发表专业论文10余篇。具有丰富的实践经验和深厚的专业理论功底，擅长复杂人身损伤程度和伤残等级鉴定。</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">医学硕士</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">教授级法医师</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">司法鉴定专家</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 专家3 -->
+                    <div class="bg-gray-50 rounded-lg overflow-hidden card-hover">
+                        <img src="杨芬.jpg" alt="杨芬 副主任法医师" class="w-full h-68 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold mb-1">杨芬</h3>
+                            <p class="text-primary font-medium mb-3">副主任法医师</p>
+                            <p class="text-gray-600 text-sm mb-4">临床医学专业毕业，从事法医临床鉴定工作30余年，发表专业论文10余篇。具有丰富的实践经验和深厚的专业理论功底，擅长道路交通事故、工伤、人体意外伤害伤残鉴定。</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">医学硕士</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">副主任法医师</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">司法鉴定专家</span>
+                            </div>
+                        </div>
+                    </div>
+                <!-- 专家4 -->
+                    <div class="bg-gray-50 rounded-lg overflow-hidden card-hover">
+                        <img src="邢兵.jpg" alt="邢兵 教授" class="w-full h-68 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold mb-1">邢兵</h3>
+                            <p class="text-primary font-medium mb-3">教授级法医师 </p>
+                            <p class="text-gray-600 text-sm mb-4">从事法医临床司法鉴定工作30余年，发表专业论文20余篇，擅长医疗损害鉴定、伤病关系分析，具有丰富的实践经验和深厚的专业理论功底，擅长复杂人身损伤程度和伤残等级鉴定。</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">医学硕士</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">教授级法医师</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">司法鉴定专家</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 专家5 -->
+                    <div class="bg-gray-50 rounded-lg overflow-hidden card-hover">
+                        <img src="李卫国.jpg" alt="李卫国 教授" class="w-full h-68 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold mb-1">李卫国</h3>
+                            <p class="text-primary font-medium mb-3">教授级法医师</p>
+                            <p class="text-gray-600 text-sm mb-4">临床医学专业背景，从事法医鉴定工作10余年，擅长医疗损害鉴定、伤病关系分析，发表专业论文10余篇。具有丰富的实践经验和深厚的专业理论功底，擅长复杂人身损伤程度和伤残等级鉴定。</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">临床医学学士</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">教授级法医师</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">司法鉴定专家</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 专家6 -->
+                    <div class="bg-gray-50 rounded-lg overflow-hidden card-hover">
+                        <img src="董树栋.jpg" alt="董树栋 主任法医师" class="w-full h-68 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold mb-1">董树栋</h3>
+                            <p class="text-primary font-medium mb-3">主任法医师</p>
+                            <p class="text-gray-600 text-sm mb-4">临床医学专业毕业，从事法医临床鉴定工作10余年，发表专业论文20余篇。具有丰富的实践经验和深厚的专业理论功底，擅长道路交通事故、工伤、人体意外伤害伤残鉴定。</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">医学硕士</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">副主任法医师</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">司法鉴定专家</span>
+                            </div>
+                        </div>
+                    </div>
+<!-- 专家7 -->
+                    <div class="bg-gray-50 rounded-lg overflow-hidden card-hover">
+                        <img src="刘芳君.jpg" alt="刘芳君 教授" class="w-full h-68 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold mb-1">刘芳君</h3>
+                            <p class="text-primary font-medium mb-3">教授级法医师</p>
+                            <p class="text-gray-600 text-sm mb-4">从事法医临床司法鉴定工作30余年，发表专业论文20余篇，擅长医疗损害鉴定、伤病关系分析，具有丰富的实践经验和深厚的专业理论功底，擅长复杂人身损伤程度和伤残等级鉴定。</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">医学硕士</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">教授级法医师</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">司法鉴定专家</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 专家8 -->
+                    <div class="bg-gray-50 rounded-lg overflow-hidden card-hover">
+                        <img src="李娜娜.jpg" alt="李娜娜 讲师" class="w-full h-68 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold mb-1">李娜娜</h3>
+                            <p class="text-primary font-medium mb-3">主治法医师</p>
+                            <p class="text-gray-600 text-sm mb-4">法医学专业毕业，从事法医鉴定工作10余年，擅长医疗损害鉴定、伤病关系分析，发表专业论文10余篇。具有丰富的实践经验和深厚的专业理论功底，擅长复杂人身损伤程度和伤残等级鉴定。</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">法医学硕士</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">主治法医师</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">司法鉴定专家</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 专家9 -->
+                    <div class="bg-gray-50 rounded-lg overflow-hidden card-hover">
+                        <img src="张利蕊.jpg" alt="张利蕊 讲师" class="w-full h-68 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold mb-1">张利蕊</h3>
+                            <p class="text-primary font-medium mb-3">主治法医师</p>
+                            <p class="text-gray-600 text-sm mb-4">法医学专业毕业，从事法医临床鉴定工作10余年，发表专业论文10余篇。具有丰富的实践经验和深厚的专业理论功底，擅长道路交通事故、工伤、人体意外伤害伤残鉴定。</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">法医学硕士</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">主治法医师</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">司法鉴定专家</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 专家10 -->
+                    <div class="bg-gray-50 rounded-lg overflow-hidden card-hover">
+                        <img src="李苗苗.jpg" alt="李苗苗 法医师" class="w-full h-68 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold mb-1">李苗苗</h3>
+                            <p class="text-primary font-medium mb-3">法医师</p>
+                            <p class="text-gray-600 text-sm mb-4">法医学专业毕业，从事法医临床鉴定工作10余年。具有丰富的实践经验和深厚的专业理论功底，擅长道路交通事故、工伤、人体意外伤害伤残鉴定。</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">法医学学士</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">法医师</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">司法鉴定人</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 专家11 -->
+                    <div class="bg-gray-50 rounded-lg overflow-hidden card-hover">
+                        <img src="罗宇涵.jpg" alt="罗宇涵" class="w-full h-68 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold mb-1">罗宇涵</h3>
+                            <p class="text-primary font-medium mb-3">法医师</p>
+                            <p class="text-gray-600 text-sm mb-4">法医学专业毕业，从事法医临床鉴定工作5年。具有丰富的实践经验和深厚的专业理论功底，擅长道路交通事故、工伤、人体意外伤害伤残鉴定。</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">法医学学士</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">法医师</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">司法鉴定人</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 专家12 -->
+                    <div class="bg-gray-50 rounded-lg overflow-hidden card-hover">
+                        <img src="吕志豪.jpg" alt="吕志豪 法医师" class="w-full h-68 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold mb-1">吕志豪</h3>
+                            <p class="text-primary font-medium mb-3">法医师</p>
+                            <p class="text-gray-600 text-sm mb-4">法医学专业毕业，从事法医临床鉴定工作5余年。具有丰富的实践经验和深厚的专业理论功底，擅长道路交通事故、工伤、人体意外伤害伤残鉴定。</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">法医学学士</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">法医师</span>
+                                <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">司法鉴定人</span>
+                            </div>
+                        </div>
+                    </div>
+               </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 在线咨询 -->
+    <section id="contact" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title">在线咨询</h2>
+            
+            <div class="max-w-5xl mx-auto">
+                <div class="grid md:grid-cols-5 gap-8">
+                    <!-- 联系信息 -->
+                    <div class="md:col-span-2 bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="text-xl font-semibold mb-6">联系我们</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center shrink-0 mt-1">
+                                    <i class="fa fa-map-marker text-primary"></i>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-medium mb-1">机构地址</h4>
+                                    <p class="text-gray-600 text-sm">安阳市北关区光辉路路10号龙光商务大厦4层</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center shrink-0 mt-1">
+                                    <i class="fa fa-phone text-primary"></i>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-medium mb-1">联系电话</h4>
+                                    <p class="text-gray-600 text-sm">0372-3683356（工作日 8:30-18:00）</p>
+                                    <p class="text-gray-600 text-sm">13503974815（李主任）</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center shrink-0 mt-1">
+                                    <i class="fa fa-envelope text-primary"></i>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-medium mb-1">电子邮箱</h4>
+                                    <p class="text-gray-600 text-sm">ayzdjds@163.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center shrink-0 mt-1">
+                                    <i class="fa fa-clock-o text-primary"></i>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-medium mb-1">工作时间</h4>
+                                    <p class="text-gray-600 text-sm">周一至周五：8:30 - 18:00</p>
+                                    <p class="text-gray-600 text-sm">周六、周日：休息（节假日除外）</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 二维码 -->
+                        <div class="mt-8 text-center">
+                            <p class="mb-2 text-sm text-gray-600">扫码添加微信咨询</p>
+                            <div class="w-40 h-40 bg-white border border-gray-200 mx-auto flex items-center justify-center">
+                                <img src="机构二维码.jpg" alt="微信咨询二维码" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 咨询表单 -->
+                    <div class="md:col-span-3 bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="text-xl font-semibold mb-6">在线咨询表单</h3>
+                        <form id="consultForm" class="space-y-4">
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="name" class="block text-sm font-medium text-gray-700 mb-1">姓名 *</label>
+                                    <input type="text" id="name" name="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition">
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">联系电话 *</label>
+                                    <input type="tel" id="phone" name="phone" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">电子邮箱</label>
+                                <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition">
+                            </div>
+                            
+                            <div>
+                                <label for="consultType" class="block text-sm font-medium text-gray-700 mb-1">咨询类型 *</label>
+                                <select id="consultType" name="consultType" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition">
+                                    <option value="">请选择咨询类型</option>
+                                    <option value="损伤程度鉴定">损伤程度鉴定</option>
+                                    <option value="伤残等级鉴定">伤残等级鉴定</option>
+                                    <option value="医疗损害鉴定">医疗损害鉴定</option>
+                                    <option value="误工护理营养期鉴定">误工护理营养期鉴定</option>
+                                    <option value="其他">其他</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label for="content" class="block text-sm font-medium text-gray-700 mb-1">咨询内容 *</label>
+                                <textarea id="content" name="content" rows="5" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition resize-none"></textarea>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <input type="checkbox" id="agree" name="agree" required class="w-4 h-4 text-primary focus:ring-primary border-gray-300 rounded">
+                                <label for="agree" class="ml-2 block text-sm text-gray-700">我同意本所对我的咨询信息进行处理和回复 *</label>
+                            </div>
+                            
+                            <button type="submit" class="w-full bg-primary text-white font-medium py-3 rounded-lg hover:bg-primary/90 transition-colors duration-300">
+                                提交咨询 <i class="fa fa-paper-plane ml-2"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">机构简介</h3>
+                    <p class="text-gray-400 text-sm">安阳张德法医临床司法鉴定所是经河南省司法厅批准设立的专业法医临床司法鉴定机构，为社会提供专业、公正的司法鉴定服务。</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">快速导航</h3>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#home" class="hover:text-white transition-colors">首页</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">机构简介</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">机构业务</a></li>
+                        <li><a href="#experts" class="hover:text-white transition-colors">专家简介</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">在线咨询</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">业务范围</h3>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li>人身损伤程度鉴定</li>
+                        <li>伤残等级鉴定</li>
+                        <li>误工护理营养期鉴定</li>
+                        <li>伤病关系鉴定</li>
+                        <li>后续治疗费用鉴定</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">联系方式</h3>
+                    <ul class="space-y-3 text-gray-400 text-sm">
+                        <li class="flex items-center">
+                            <i class="fa fa-map-marker mr-2 text-primary"></i>
+                            <span>安阳市北关区光辉路10号</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa fa-phone mr-2 text-primary"></i>
+                            <span>0372-3683356</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa fa-envelope mr-2 text-primary"></i>
+                            <span>ayzdjds@163.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-500 text-sm">
+                <p>© 2025 安阳彰德法医临床司法鉴定所 版权所有</p>
+                <p class="mt-2">豫ICP备XXXXXXXX号 | 司法鉴定许可证号：XXXXXXXX</p>
+                <p class="mt-1">本网站仅提供信息咨询服务，不构成任何法律意见</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="backToTop" class="fixed bottom-8 right-8 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-all duration-300 hover:bg-primary/90">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // 移动端菜单切换
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                // 关闭移动端菜单
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+
+        const backToTopBtn = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.remove('opacity-0', 'invisible');
+                backToTopBtn.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopBtn.classList.add('opacity-0', 'invisible');
+                backToTopBtn.classList.remove('opacity-100', 'visible');
+            }
+            
+            // 导航栏高亮
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link, .nav-link-active');
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 120;
+                const sectionHeight = section.offsetHeight;
+                const sectionId = section.getAttribute('id');
+                
+                if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+                    navLinks.forEach(link => {
+                        link.classList.remove('nav-link-active');
+                        link.classList.add('nav-link');
+                        
+                        if (link.getAttribute('href') === `#${sectionId}`) {
+                            link.classList.remove('nav-link');
+                            link.classList.add('nav-link-active');
+                        }
+                    });
+                }
+            });
+        });
+        
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // 表单提交处理
+        const consultForm = document.getElementById('consultForm');
+        
+        consultForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // 简单的表单验证和提交提示
+            const formData = new FormData(consultForm);
+            const name = formData.get('name');
+            
+            // 模拟提交
+            alert(`感谢${name}的咨询！我们将在1-3个工作日内与您联系，请保持电话畅通。`);
+            consultForm.reset();
+        });
+    </script>
+</body>
+</html>
+```
+
